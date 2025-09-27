@@ -1,0 +1,11 @@
+Here is the list of requirements that need to be implemented in this project. 
+
+ Server must run in background without any user interface.
+Client should provide a prompt to user (like default TFTP client). 
+User can use commands to connect to server,  get/put file and exit.
+Following are the commands:
+connect   → To send connect request to server (IP Address)
+get            → To receive a file from server (file name)
+put           → To send a file to server (file name)
+mode       → To set mode of transfer (octet, netascii or mail)
+Bye/quit  → Close the connections and exit from client

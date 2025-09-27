@@ -1,0 +1,32 @@
+TFTP, or Trivial File Transfer Protocol, is a simple, 
+legacy protocol used to transfer files between computers
+ over a network. It's a connectionless protocol, relying 
+ on UDP for its transport, making it efficient for transferring 
+ small files, especially during network boot processes. TFTP is
+  simpler than FTP but lacks features like authentication, 
+  encryption, and reliability mechanisms. 
+
+Here's a more detailed breakdown:
+Key Features and Characteristics:
+Simplicity: TFTP is designed for simplicity and ease of implementation. 
+Connectionless: It uses UDP, so there's no need for a persistent connection, making it fast. 
+Lack of Security: It doesn't offer authentication, encryption, or access control, making it
+ vulnerable if not used in secure environments. 
+
+Port 69: TFTP uses port 69 for communication. 
+Common Use Cases:
+Network Booting: Primarily used for booting computers, especially diskless workstations,
+ by transferring the initial boot files from a TFTP server. 
+Firmware Updates: Transferring firmware images to network devices. 
+Configuration File Transfers: Moving configuration files between network devices. 
+TFTP vs. FTP: 
+FTP:
+Uses TCP, providing reliable connection, authentication, and other advanced features.
+ It is more complex to implement than TFTP.
+TFTP:
+A simpler, less secure protocol suitable for basic file transfers, especially in limited 
+resource environments like network booting. 
+Security Considerations:
+TFTP is known for its lack of security features and should not be used in environments 
+where confidentiality and integrity are critical. 
+It's essential to disable TFTP clients on devices where it's not essential to minimize security risks. 
